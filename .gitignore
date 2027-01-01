@@ -1,0 +1,18 @@
+# Build outputs
+/build/
+/dist/
+
+# Local runtime state (original LizzieYzy writes these next to the working directory)
+/config.txt
+/persist
+/save/
+/KataGoData/
+/LastConsoleLogs_*.txt
+/LastErrorLogs_*.txt
+*.log
+
+# IDE and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

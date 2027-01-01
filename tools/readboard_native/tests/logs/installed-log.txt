@@ -1,0 +1,28 @@
+﻿**********************
+Windows PowerShell 脚本开始
+开始时间: 20270101144948
+用户名: DESKTOP-CIVL69K\邓浩楠
+RunAs 用户: DESKTOP-CIVL69K\邓浩楠
+配置名称: 
+计算机: DESKTOP-CIVL69K (Microsoft Windows NT 10.0.26300.0)
+主机应用程序: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File E:\code\lizzieyzy-refresh\tools\readboard_native\tests\ui-harness.ps1 -Exe E:\katago\readboard\readboard.exe -WorkDir E:\katago\readboard -Language cn -Mode main -ShotPrefix E:\code\_run\final2-shots\installed -Port 47961 -LogPath E:\code\_run\final2-shots\installed-log.txt -MoveX 0 -MoveY 0
+进程 ID: 18100
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+[harness] started pid=17488
+[protocol] initial: ready | playponder on
+[harness] main window title=[棋盘同步工具] size=766x641
+[shot] E:\code\_run\final2-shots\installed-main.png (766x641 at 0,0)
+[protocol] version reply: version: 220430
+[harness] after quit: process exited
+**********************
+Windows PowerShell 脚本结束
+结束时间: 20270101144954
+**********************

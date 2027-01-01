@@ -1,0 +1,117 @@
+{
+  "comment-font-size": 0,
+  "shadow-size": 80,
+  "stone-indicator-type": 0,
+  "ui-font-name": "Lizzie Default",
+  "blunder-bar-color": [
+    45,
+    212,
+    191,
+    170
+  ],
+  "use-pure-stone": false,
+  "winrate-stroke-width": 1.8,
+  "comment-node-color": [
+    94,
+    234,
+    212
+  ],
+  "background-image": "background.jpg",
+  "winrate-line-color": [
+    45,
+    212,
+    191
+  ],
+  "comment-font-color": [
+    226,
+    232,
+    240
+  ],
+  "blunder-node-colors": [
+    [
+      245,
+      158,
+      11
+    ],
+    [
+      239,
+      68,
+      68
+    ],
+    [
+      234,
+      88,
+      12
+    ],
+    [
+      202,
+      138,
+      4
+    ],
+    [
+      34,
+      197,
+      94
+    ],
+    [
+      16,
+      185,
+      129
+    ],
+    [
+      6,
+      182,
+      212
+    ]
+  ],
+  "best-move-color": [
+    20,
+    184,
+    166,
+    235
+  ],
+  "blunder-winrate-thresholds": [
+    -24,
+    -12,
+    -6,
+    -3,
+    -1,
+    3,
+    100
+  ],
+  "pure-board-color": [
+    217,
+    165,
+    101
+  ],
+  "winrate-font-name": "Lizzie Default",
+  "minimum-blunder-bar-width": 1,
+  "show-stone-shadow": true,
+  "winrate-miss-line-color": [
+    167,
+    139,
+    250
+  ],
+  "background-filter": 24,
+  "comment-background-color": [
+    15,
+    23,
+    42,
+    220
+  ],
+  "board-image": "board.png",
+  "pure-background-color": [
+    15,
+    23,
+    42
+  ],
+  "scoremean-line-color": [
+    251,
+    191,
+    36
+  ],
+  "font-name": "Lizzie Default",
+  "use-pure-background": false,
+  "show-comment-node-color": true,
+  "use-pure-board": false
+}
